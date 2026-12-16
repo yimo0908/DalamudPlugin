@@ -183,7 +183,7 @@
     "Author": "zhui-zi, yimo",
     "Name": "Verification Monitor",
     "InternalName": "VerificationMonitor",
-    "AssemblyVersion": "0.0.2.0",
+    "AssemblyVersion": "0.1.0.0",
     "Description": "提取自 Keita 工具箱的独立插件，提供 AEAssist 启动自动化和插件验证到期监控功能。\n\nAEAssist 启动自动化：游戏启动后自动检查更新、加载并验证 AEAssist。\n插件验证监控：统一读取已加载插件的验证到期时间，在服务器信息栏显示状态点，到期前提醒。",
     "ApplicableVersion": "any",
     "RepoUrl": 0,
@@ -205,6 +205,6 @@
     "IconUrl": 0,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/yimo0908/DalamudPlugin/main/VerificationMonitor/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/yimo0908/DalamudPlugin/main/VerificationMonitor/latest.zip",
-    "Changelog": "修复多个插件到期时聊天提醒只显示一个的问题；提醒内容改为每个插件一行。"
+    "Changelog": "新增 Kodakku Assist 1.0 认证到期读取与游戏内认证页入口；补齐 AEAssist、PvPAuto 及混淆字段的到期读取。"
   }
 ]
