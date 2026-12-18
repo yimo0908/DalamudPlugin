@@ -2,7 +2,7 @@
   "Author": "Infi yimo",
   "Name": "EventyCN",
   "InternalName": "EventyCN",
-  "AssemblyVersion": "2.0.1.0",
+  "AssemblyVersion": "2.1.0.0",
   "Description": "在服务器栏中显示当前进行中的国服FFXIV活动\n- 从官方活动中心获取节庆活动数据\n- 服务器栏入口点击直达设置页面\n- 支持标记活动为已完成",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/Infiziert90/EventyCN",
