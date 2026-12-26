@@ -3,8 +3,8 @@
     "Author": "KirisameVanilla, Yimo",
     "Name": "SpecialWeaponProgressOverview",
     "InternalName": "SpecialWeaponProgressOverview",
-    "AssemblyVersion": "0.1.1.0",
-    "Description": "一个用来检测和快速查询肝武进度的小工具。\n角色背包直接读取，雇员背包与投影台读取游戏自带道具检索缓存，无需 Allagan Tools。",
+    "AssemblyVersion": "0.1.2.0",
+    "Description": "一个用来检测和快速查询肝武进度的小工具。\n角色背包直接读取，雇员背包与投影台读取游戏自带道具检索缓存；主界面紧凑布局，总览双列展示，详情表按需滚动并冻结表头与职业列。",
     "ApplicableVersion": "any",
     "RepoUrl": 0,
     "Tags": [
@@ -24,7 +24,7 @@
     "IconUrl": 0,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/yimo0908/DalamudPlugin/main/SpecialWeaponProgressOverview/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/yimo0908/DalamudPlugin/main/SpecialWeaponProgressOverview/latest.zip",
-    "Changelog": "refactor: 移除 Allagan Tools 依赖，改用游戏自带 ItemFinderModule 读取雇员背包与投影台数据"
+    "Changelog": "refactor: 紧凑化总览与详情界面，设定默认窗口尺寸、总览双列与环形进度自适应换行、详情表按需滚动并冻结表头与职业列；修复多余边框线条，替换过时 ExtractText 调用"
   },
   {
     "Author": "uy/sun, yimo",
